@@ -1,8 +1,8 @@
-# Lief (廖文东) · AI Agent Systems & Full-Stack Engineer
+# Lief · AI Agent Systems & Full-Stack Engineer
 
 **Shenzhen, China** · Building production AI Agent workflows, LLM Evals, MCP servers, and plugin-based full-stack SaaS.
 
-[Personal Site & Portfolio](https://lief.liaolief.com) · [Live SaaS: 意点 AI](https://ai.liaolief.com) · [Open-Source MCP: yidianai/yidian-mcp](https://github.com/yidianai/yidian-mcp)
+[Live SaaS: 意点 AI](https://ai.liaolief.com) · [Open-Source MCP: yidianai/yidian-mcp](https://github.com/yidianai/yidian-mcp)
 
 ---
 
@@ -33,7 +33,6 @@ Claude / Cursor / Codex (MCP)     ──▶   ├── Streamable HTTP /mcp (?t
 | **[familiar](https://github.com/liaolief/familiar)** | Terminal companion CLI for Claude Code with multi-pet leveling & ANSI renderer | TypeScript, Node CLI | [npm: claude-familiar](https://www.npmjs.com/package/claude-familiar) |
 | **[lief-ai-standards](https://github.com/liaolief/lief-ai-standards)** | Production AI coding standards, `AGENTS.md` templates, cross-model review rules & engineering guardrails | Python, Markdown, CI | Open Source |
 | **[agent-flow-visualizer](https://github.com/liaolief/agent-flow-visualizer)** | Zero-dependency interactive AI Agent workflow visualizer in pure browser | JavaScript, SVG, Canvas 2D | Open Source |
-| **[lief-portfolio](https://github.com/liaolief/lief-portfolio)** | 2036 WebGL volumetric fluid spatial portfolio & architecture showcase | WebGL, GLSL, Vanilla JS | [lief.liaolief.com](https://lief.liaolief.com) |
 
 ---
 
